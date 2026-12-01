@@ -1181,7 +1181,7 @@ export default function App() {
   );
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/properties')
+    fetch('https://homelyhubnew.onrender.com/api/properties')
       .then(response => {
         if (!response.ok) {
           throw new Error('Backend connection failed');
@@ -1262,3 +1262,4 @@ export default function App() {
     </>
   );
 }
+
