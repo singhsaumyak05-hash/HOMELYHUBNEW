@@ -1,4 +1,4 @@
-import Assistant from "./Assistant";
+import Assistant from "./assistant";
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   Link, Route, Routes, useNavigate, useParams
@@ -1262,4 +1262,5 @@ export default function App() {
     </>
   );
 }
+
 
